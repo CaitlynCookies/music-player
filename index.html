@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background -->
+  <div class="background-container">
+    <img src="assets/background.png" class="background">
+  </div>
+
+  <!-- Player controls -->
+  <div class="player-controls">
+    <button id="prev-button" class="control-button">
+      <img src="assets/prev.svg" class="icon">
+    </button>
+    <button id="play-button" class="control-button">
+      <img src="assets/play.svg" class="icon">
+    </button>
+    <button id="pause-button" class="control-button hidden">
+      <img src="assets/pause.svg" class="icon">
+    </button>
+    <button id="next-button" class="control-button">
+      <img src="assets/next.svg" class="icon">
+    </button>
+  </div>
+
+  <!-- Progress bar -->
+  <div class="progress-container" id="progress-container">
+    <div class="progress-bar" id="progress-bar">
+      <div class="progress-handle" id="progress-handle"></div>
+    </div>
+  </div>
+
+  <!-- Hidden audio element -->
+  <audio id="audio" src="assets/像晴天像雨天.mp3"></audio>
+
+  <!-- Album cover -->
+  <div class="album-cover-container">
+    <img id="album-cover" src="assets/像晴天像雨天cover.png" alt="Album Cover">
+  </div>
+
+
+  <script src="renderer.js"></script>
+</body>
+</html>
