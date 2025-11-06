@@ -22,7 +22,7 @@
     "linux": {
       "target": "AppImage"
     }
-  }
+  },
   "devDependencies": {
     "electron": "^26.2.0",
     "electron-builder": "^24.6.0"

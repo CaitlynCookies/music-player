@@ -62,7 +62,7 @@
 .progress-bar {
   width: 0%;
   height: 100%;
-  background-color: #1db954;
+  background-color: #ffffff;
   border-radius: 5px;
   position: relative;
   transition: width 0.2s linear;
@@ -82,7 +82,7 @@
 
 .album-cover-container {
   position: fixed;         /* stays in place */
-  top: 50px;               /* distance from top */
+  top: 100px;               /* distance from top */
   left: 50%;
   transform: translateX(-50%);
   width: 200px;            /* desired album cover size */
